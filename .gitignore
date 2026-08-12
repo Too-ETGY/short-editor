@@ -1,0 +1,5 @@
+.env
+venv/
+editor-data/
+
+secrets-but-put-where/
